@@ -1,0 +1,16 @@
+{
+  "name": "quadrant",
+  "version": "0.1.0",
+  "description": "Mobile MMO - Explore. Battle. Upgrade.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": ["game", "mmo", "webgl", "mobile"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "express": "^4.18.2"
+  }
+}
